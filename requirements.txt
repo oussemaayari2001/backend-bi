@@ -1,0 +1,15 @@
+flask
+pandas
+numpy
+pyodbc
+joblib
+scikit-learn
+scipy
+flask_sqlalchemy
+flask_bcrypt
+flasgger
+pymysql
+PyJWT
+flask-cors
+matplotlib
+networkx
